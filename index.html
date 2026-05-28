@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Dispatch — Blog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- Sticky masthead -->
+<header class="masthead">
+  <a class="masthead__logo" href="#">The <span>Dispatch</span></a>
+  <nav>
+    <ul class="masthead__nav">
+      <li><a href="#" class="active">Latest</a></li>
+      <li><a href="#">Culture</a></li>
+      <li><a href="#">Science</a></li>
+      <li><a href="#">Tech</a></li>
+      <li><a href="#">Opinion</a></li>
+    </ul>
+  </nav>
+  <input class="masthead__search" type="search" placeholder="Search posts…" id="searchInput" aria-label="Search posts" />
+</header>
+
+<!-- Issue bar -->
+<div class="issue-bar">
+  Vol. XII, No. 24 <span>·</span> Thursday, 29 May 2026 <span>·</span> 14 articles this week
+</div>
+
+<!-- Hero post (first post injected here) -->
+<div id="heroSection"></div>
+
+<!-- Filter strip -->
+<div class="filter-strip">
+  <span class="filter-label">Filter by</span>
+  <button class="tag-btn active" data-tag="all">All</button>
+  <button class="tag-btn" data-tag="Culture">Culture</button>
+  <button class="tag-btn" data-tag="Science">Science</button>
+  <button class="tag-btn" data-tag="Technology">Technology</button>
+  <button class="tag-btn" data-tag="Opinion">Opinion</button>
+  <button class="tag-btn" data-tag="History">History</button>
+</div>
+
+<!-- Posts grid -->
+<section class="grid-section">
+  <div class="section-header">
+    <h2 class="section-title">Recent Articles</h2>
+    <span class="post-count" id="postCount"></span>
+  </div>
+  <div class="posts-grid" id="postsGrid"></div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="site-footer">
+    <div class="footer-logo">The <span>Dispatch</span></div>
+    <p class="footer-copy">© 2026 The Dispatch. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Post modal -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-tag" id="modalTag"></span>
+      <h1 class="modal-title" id="modalTitle"></h1>
+      <div class="modal-meta" id="modalMeta"></div>
+      <button class="modal-close" id="modalClose" aria-label="Close article">&#x2715;</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+<script src="./script.js"></script>
+
+</body>
+</html>
